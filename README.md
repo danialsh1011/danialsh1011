@@ -61,6 +61,7 @@
 - 🧹 Data Cleaning and Preparation
 - 📈 Data Visualization
 - 🧪 Practicing unit testing with pytest and mocking
+- 🐧 Linux Fundamentals and Command-Line Basics
 - 🤖 Building a foundation for Machine Learning
 
 ---
